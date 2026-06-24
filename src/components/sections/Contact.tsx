@@ -52,7 +52,7 @@ export default function Contact() {
 
         {/* LinkedIn */}
         <motion.a
-          href="https://www.linkedin.com/in/vansh-sharma2407"
+          href="https://www.linkedin.com/in/vansh-sharma7675"
           target="_blank"
           rel="noopener noreferrer"
           whileHover={{ y: -5 }}
@@ -63,7 +63,7 @@ export default function Contact() {
           </div>
           <div>
             <h3 className="font-bold text-gray-900 dark:text-white">LinkedIn</h3>
-            <p className="text-gray-600 dark:text-gray-400 text-sm flex-wrap break-all">vansh-sharma2407</p>
+            <p className="text-gray-600 dark:text-gray-400 text-sm flex-wrap break-all">vansh-sharma7675</p>
           </div>
         </motion.a>
 

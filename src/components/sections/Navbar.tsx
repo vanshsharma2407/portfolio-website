@@ -33,7 +33,7 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         <a href="#home" className="text-2xl font-bold tracking-tighter">
-          MatruCare<span className="text-blue-500">.AI</span>
+          Port<span className="text-blue-500">folio</span>
         </a>
 
         {/* Desktop Nav */}
